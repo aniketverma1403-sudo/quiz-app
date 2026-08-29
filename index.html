@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Quiz App</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.18.1/axios.min.js" integrity="sha512-l1tCs7ua0mpVzhqYBRTbxh05c4bT7cu1Ma5vSpcwT9yP75wEkbGhwIe1kxmowZRVXxwjTMCbogc3A7y4SUfT7w==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Loader / Status -->
+        <div id="loader" class="loader">Loading Questions...</div>
+
+        <!-- Quiz Box -->
+        <div id="quiz-box" class="hide">
+            <div class="header">
+                <span id="question-number">Question 1/10</span>
+                <span id="score-count">Score: 0</span>
+            </div>
+
+            <h2 id="question-text">Question text goes here?</h2>
+
+            <div id="options-container" class="options-container">
+                <!-- Answer buttons will be dynamically injected here -->
+            </div>
+
+            <button id="next-btn" class="next-btn hide">Next Question</button>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-box" class="hide">
+            <h2>Quiz Finished!</h2>
+            <p id="final-score">Your score: 0 out of 10</p>
+            <button id="restart-btn" onclick="location.reload()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
